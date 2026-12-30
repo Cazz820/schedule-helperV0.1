@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Schedule Helper</title>
+  <link rel="stylesheet" href="sidepanel.css" />
+</head>
+<body>
+  <header>
+    <h1>Schedule Helper</h1>
+    <div class="row">
+      <span id="schoolBadge" class="muted small"></span>
+      <button id="reportBtn" class="btn link small" title="Report a bug or suggest an idea">Report a problem</button>
+    </div>
+  </header>
+  <nav id="tabs">
+    <button data-tab="needs" class="active">1 · Needs</button>
+    <button data-tab="sections">2 · Sections</button>
+    <button data-tab="schedules">3 · Schedules</button>
+    <button data-tab="settings">Settings</button>
+  </nav>
+  <main id="view"></main>
+  <script type="module" src="sidepanel.js"></script>
+</body>
+</html>
