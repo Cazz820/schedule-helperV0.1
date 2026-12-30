@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Schedule Helper",
+  "version": "0.1",
+  "description": "See what classes you still need, which sections are offered, and RateMyProfessors scores for each professor, all in one place.",
+  "permissions": ["storage", "sidePanel"],
+  "host_permissions": ["https://www.ratemyprofessors.com/*"],
+  "background": { "service_worker": "src/background.js", "type": "module" },
+  "action": { "default_title": "Open Schedule Helper" },
+  "side_panel": { "default_path": "src/sidepanel/index.html" },
+  "content_scripts": [
+    {
+      "matches": ["https://*/StudentRegistrationSsb/*"],
+      "js": ["src/adapters/banner9.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": ["https://*/responsiveDashboard/*", "https://*/DashboardServlet/*", "https://*/Dashboard/*"],
+      "js": ["src/adapters/degreeworks.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    { "resources": ["src/lib/auditParser.js"], "matches": ["https://*/*"] }
+  ]
+}
