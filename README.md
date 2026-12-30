@@ -16,11 +16,21 @@ It runs inside the student's own browser, using portals they are already logged 
 
 ---
 
+## First-time walkthrough
+
+The first time anyone opens the side panel, a 9-screen tour explains the back-and-forth between their school's website and the panel, then each tab (Needs, Sections, Schedules, Settings). It ends with three choices: pick your school, try the demo, or start on Needs.
+
+- **Reopen it any time:** **How it works** at the top of the panel, or **How this tab works** at the top of each tab (opens the tour on that tab's screen).
+- **Edit the wording:** everything is in `src/sidepanel/tutorial.js`.
+- **For every school:** the tour uses no school-specific wording. It explains what to do when a school's pages can't be read automatically (paste the audit, add sections by hand).
+
+---
+
 ## How a student uses it
 
 - **Step 1 · Needs:** Open the DegreeWorks audit and click the floating **"Send what I still need"** button. If your school uses something else, paste your audit text or type course codes.
 - **Pick courses:** Tap the courses you want this term. Wildcards like "CSCI 4000-level (any)" are supported.
-- **Step 2 · Sections:** Open the Banner registration page and click **"Send open sections for my courses"**. Each section then shows the professor's rating, difficulty, "would take again" percentage, and written reviews.
+- **Step 2 · Sections:** On the Banner registration page, type the courses in the floating box's **Courses** field (like `HIST 213, CS 280`) and click **Find sections & ratings**, then **Open Schedule Helper**. Each section shows the professor's rating, difficulty, "would take again" percentage, and written reviews.
 - **Step 3 · Schedules:** Set preferences (earliest/latest time, days off, minimum rating, open seats only), then click **Build schedules**. Flip through ranked options on a weekly calendar and copy the CRNs (course registration numbers) into registration.
 
 ---
